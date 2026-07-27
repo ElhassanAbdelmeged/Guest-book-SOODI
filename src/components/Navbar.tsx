@@ -46,9 +46,9 @@ export default function Navbar() {
           <span className="flex items-center gap-0.5 text-cardred">
             <SuitIcon suit="heart" className="h-5 w-5" />
           </span>
-          <span className="text-gold">M</span>
+          <span className="text-gold">A</span>
           <span className="text-cream/70">&amp;</span>
-          <span className="text-gold">N</span>
+          <span className="text-gold">M</span>
         </button>
 
         {/* Desktop links */}
