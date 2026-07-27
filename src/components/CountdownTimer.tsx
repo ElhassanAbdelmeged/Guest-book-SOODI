@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
-// Wedding: Saturday, August 8, 2026, 7:00 PM (Cairo / UTC+3 -> use +03:00 offset).
-const TARGET = new Date("2026-08-08T19:00:00+03:00").getTime();
+// Wedding: Wednesday, August 5, 2026, 7:00 PM (Cairo / UTC+3 -> use +03:00 offset).
+const TARGET = new Date("2026-08-05T19:00:00+03:00").getTime();
 
 type TimeLeft = {
   days: number;

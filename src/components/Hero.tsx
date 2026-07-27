@@ -37,7 +37,7 @@ export default function Hero() {
           <PlayingCard
             rank="K"
             suit="heart"
-            name={t("hero.malek")}
+            name={t("hero.groom")}
             role={t("hero.king")}
             center={<SuitIcon suit="heart" className="h-6 w-6 sm:h-14 sm:w-14" />}
           />
@@ -68,7 +68,7 @@ export default function Hero() {
           <PlayingCard
             rank="Q"
             suit="heart"
-            name={t("hero.noha")}
+            name={t("hero.bride")}
             role={t("hero.queen")}
             center={<SuitIcon suit="heart" className="h-6 w-6 sm:h-14 sm:w-14" />}
           />
@@ -82,8 +82,8 @@ export default function Hero() {
         transition={{ delay: 1.2, duration: 0.8 }}
         className="relative z-10 mt-8 px-4 py-2 text-center font-script text-4xl leading-relaxed text-gold-shimmer sm:mt-10 sm:text-6xl md:text-7xl"
       >
-        {t("hero.malek")} <span className="text-gold">&amp;</span>{" "}
-        {t("hero.noha")}
+        {t("hero.groom")} <span className="text-gold">&amp;</span>{" "}
+        {t("hero.bride")}
       </motion.h1>
 
       <motion.p

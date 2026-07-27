@@ -17,9 +17,9 @@
     "and": "&",
     "king": "King of Hearts",
     "queen": "Queen of Hearts",
-    "malek": "Malek",
-    "noha": "Noha",
-    "date": "Saturday, August 8, 2026",
+    "groom": "Ahmed",
+    "bride": "Mai",
+    "date": "August 4 & 5, 2026",
     "scrollHint": "Scroll to explore"
   },
   "countdown": {
@@ -33,13 +33,24 @@
   "details": {
     "title": "Wedding Details",
     "subtitle": "You are cordially invited to celebrate our love",
-    "when": "When",
-    "date": "Saturday, August 8, 2026",
-    "time": "7:00 PM",
-    "where": "Where",
-    "venue": "El Masa Hall",
-    "venueDetails": "International Park, Nasr City, Cairo",
-    "mapButton": "Open in Google Maps"
+    "henna": {
+      "label": "Henna Night",
+      "day": "Tuesday",
+      "date": "August 4, 2026",
+      "time": "At the groom's home",
+      "venue": "Groom's Home",
+      "venueDetails": "San El Hagar",
+      "mapButton": "Home Location"
+    },
+    "wedding": {
+      "label": "Wedding Ceremony",
+      "day": "Wednesday",
+      "date": "August 5, 2026",
+      "time": "7:00 PM",
+      "venue": "Riviera Hall",
+      "venueDetails": "Ismailia",
+      "mapButton": "Hall Location"
+    }
   },
   "guestbook": {
     "title": "Our Guest Book",
@@ -53,7 +64,7 @@
     "error": "Something went wrong. Please try again.",
     "validation": "Please fill in your name and message.",
     "bookTitle": "Guest Book",
-    "bookSubtitle": "Malek & Noha",
+    "bookSubtitle": "Ahmed & Mai",
     "coverHint": "Flip the pages",
     "empty": "Be the first to sign our guest book!",
     "loading": "Opening the book...",
@@ -69,8 +80,8 @@
     "button": "Open Photo Album"
   },
   "footer": {
-    "names": "Malek & Noha",
-    "date": "8 . 8 . 2026",
+    "names": "Ahmed & Mai",
+    "date": "4 - 5 . 8 . 2026",
     "madeWith": "Made with love"
   }
 }

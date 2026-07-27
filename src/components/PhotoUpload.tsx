@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import SuitIcon from "./SuitIcon";
 
 const DRIVE_URL =
-  "https://drive.google.com/drive/folders/1Hbwl4z2b-dfB8OoWJUfebJrYEvtwE1ah?usp=drive_link";
+  "https://drive.google.com/drive/folders/1UGe5grEng_3-3WIpVSuHH9VT55z1bwQ2?usp=sharing";
 
 const qrSrc = `${import.meta.env.BASE_URL}qr-code.png`;
 
